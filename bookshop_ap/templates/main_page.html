@@ -1,0 +1,27 @@
+<h1>{{company_name}}</h1>
+
+<h3>{{subtitle}}</h3>
+
+<hr>
+
+
+<p><b>{{company_name}}</b> - это уютный книжный магазин для тех, кто любит читать.<br>
+У нас вы найдете <i>художественную литературу</i>, научные книги и современные бестселлеры.<br>
+Мы верим, что каждая книга может изменить человека<br>
+</p>
+
+<img width="200" src="https://st2.depositphotos.com/2769299/7314/i/950/depositphotos_73146775-stock-photo-a-stack-of-books-on.jpg" alt="стопка книг"> 
+
+<hr>
+
+<h1>Популярные книги</h1>
+{% for st in featured_books %}
+<ul><li><p> {{ st }} </p></li></ul>
+{% endfor %}
+
+
+<br>
+
+<hr>
+
+<p><i>Читайте больше - живите ярче</i></p>
